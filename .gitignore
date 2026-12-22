@@ -1,17 +1,20 @@
-# .NET build output
-[Bb]in/
-[Oo]bj/
+# SQL Server local databases and exports
+*.bak
+*.bacpac
+*.mdf
+*.ldf
+*.ndf
+*.trn
+*.xel
+*.log
 
-# IDE files
+# IDE / local workspace files
 .vs/
+.vscode/
 .idea/
 *.user
 *.suo
 
-# Test output
-TestResults/
-coverage/
-
-# OS files
-.DS_Store
-Thumbs.db
+# The included session recording may contain other participants' voices/images.
+# It is retained in the ZIP for personal reference but is not tracked by Git.
+/private-assets/
